@@ -36,6 +36,4 @@ The system is built as a decoupled microservice. When a user uploads content:
 *   **Accuracy:** Improved moderation precision by fine-tuning the confidence thresholds for AI-detected labels.
 *   **Efficiency:** Successfully automated [X]% of the moderation workload, allowing human moderators to focus only on borderline cases.
 
-## 📄 License
 
-This project was developed as proprietary software during my tenure at Tata Consultancy Services (TCS). The source code is not publicly available.
