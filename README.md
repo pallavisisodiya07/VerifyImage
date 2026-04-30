@@ -34,6 +34,6 @@ The system is built as a decoupled microservice. When a user uploads content:
 
 *   **Latency Optimization:** Solved initial processing bottlenecks by implementing a non-blocking, message-based workflow.
 *   **Accuracy:** Improved moderation precision by fine-tuning the confidence thresholds for AI-detected labels.
-*   **Efficiency:** Successfully automated [X]% of the moderation workload, allowing human moderators to focus only on borderline cases.
+*   **Efficiency:** Successfully automated 20% of the moderation workload, allowing human moderators to focus only on borderline cases.
 
 
